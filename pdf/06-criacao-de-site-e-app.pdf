@@ -1,0 +1,133 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1424 >>
+stream
+0.96 0.98 0.97 rg
+0 0 595 842 re
+f
+0.07 0.35 0.25 rg
+0 790 595 52 re
+f
+0.06 0.55 0.82 rg
+0 780 595 8 re
+f
+BT
+50 814 Td
+/F1 11 Tf
+0.90 1.00 0.96 rg
+(INFO75 - Mundo da Informatica | Material de Aula) Tj
+ET
+BT
+50 754 Td
+14 TL
+/F1 16 Tf
+0.05 0.36 0.27 rg
+() Tj
+T*
+/F1 11 Tf
+0.10 0.16 0.20 rg
+(AULA COMPLETA 06 - CRIA!ÒO DE SITE E APP) Tj
+T*
+() Tj
+T*
+(Objetivo da aula:) Tj
+T*
+(Criar projeto real com front-end e lógica básica.) Tj
+T*
+() Tj
+T*
+(Parte 1 - HTML sem"ntico:) Tj
+T*
+(Estrutura base:) Tj
+T*
+(header, main, section, footer.) Tj
+T*
+(Isso melhora organização e acessibilidade.) Tj
+T*
+() Tj
+T*
+(Parte 2 - CSS responsivo:) Tj
+T*
+(Usar flexbox/grid.) Tj
+T*
+(Boas práticas:) Tj
+T*
+(- Espaçamento consistente.) Tj
+T*
+(- Contraste legível.) Tj
+T*
+(- Adaptar para celular.) Tj
+T*
+() Tj
+T*
+(Parte 3 - JavaScript:) Tj
+T*
+(Capturar formulário.) Tj
+T*
+(Validar campos obrigatórios.) Tj
+T*
+(Renderizar lista de itens.) Tj
+T*
+() Tj
+T*
+(Exemplo:) Tj
+T*
+(App de tarefas com:) Tj
+T*
+(- Input de tarefa) Tj
+T*
+(- Botão adicionar) Tj
+T*
+(- Lista de tarefas) Tj
+T*
+(- Botão concluir/excluir) Tj
+T*
+() Tj
+T*
+(Parte 4 - Publicação local:) Tj
+T*
+(Executar em ambiente local e testar no navegador.) Tj
+T*
+(Documentar como rodar o projeto.) Tj
+T*
+() Tj
+T*
+(Checklist de domínio:) Tj
+T*
+([ ] Estruturo página com HTML correto.) Tj
+T*
+([ ] Deixo layout funcional no celular.) Tj
+T*
+([ ] Implemento interação real com JavaScript.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1793
+%%EOF

@@ -1,0 +1,125 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1519 >>
+stream
+0.96 0.98 0.97 rg
+0 0 595 842 re
+f
+0.07 0.35 0.25 rg
+0 790 595 52 re
+f
+0.06 0.55 0.82 rg
+0 780 595 8 re
+f
+BT
+50 814 Td
+/F1 11 Tf
+0.90 1.00 0.96 rg
+(INFO75 - Mundo da Informatica | Material de Aula) Tj
+ET
+BT
+50 754 Td
+14 TL
+/F1 16 Tf
+0.05 0.36 0.27 rg
+() Tj
+T*
+/F1 11 Tf
+0.10 0.16 0.20 rg
+(AULA COMPLETA 05 - CONFIGURA!ÒO DE SERVIDOR) Tj
+T*
+() Tj
+T*
+(Objetivo da aula:) Tj
+T*
+(Subir servidor local funcional e com segurança básica.) Tj
+T*
+() Tj
+T*
+(Conceitos:) Tj
+T*
+(Servidor é máquina/serviço que entrega recurso para clientes \(arquivos, sistema, site, banco\).) Tj
+T*
+() Tj
+T*
+(Parte 1 - Servidor local \(laboratório\):) Tj
+T*
+(Opção simples: XAMPP \(Apache + MySQL + PHP\).) Tj
+T*
+(Instalação:) Tj
+T*
+(1\) Instalar XAMPP.) Tj
+T*
+(2\) Iniciar Apache e MySQL.) Tj
+T*
+(3\) Colocar arquivo index.html na pasta htdocs.) Tj
+T*
+(4\) Acessar http://localhost.) Tj
+T*
+() Tj
+T*
+(Parte 2 - Usuários e permissões:) Tj
+T*
+(Criar usuários com acesso mínimo necessário.) Tj
+T*
+(Evitar conta admin para tarefas comuns.) Tj
+T*
+() Tj
+T*
+(Parte 3 - Backup e log:) Tj
+T*
+(Backup da pasta do projeto e do banco.) Tj
+T*
+(Registro de alterações \(data, o que mudou, responsável\).) Tj
+T*
+() Tj
+T*
+(Prática guiada:) Tj
+T*
+(1\) Publicar página local.) Tj
+T*
+(2\) Criar banco simples e tabela de contatos.) Tj
+T*
+(3\) Exportar backup do banco.) Tj
+T*
+() Tj
+T*
+(Checklist de domínio:) Tj
+T*
+([ ] Consigo subir serviço local.) Tj
+T*
+([ ] Sei diferenciar serviço web e banco.) Tj
+T*
+([ ] Faço backup antes de mudança crítica.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1888
+%%EOF
